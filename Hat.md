@@ -30,6 +30,10 @@
 * http://pycoders.com/ - еще новости
 * http://habrahabr.ru/post/205944/ - полезные материалы для начального уровня.
 * http://pythonanywhere.com/ - бесплатный и простой хостинг для джанги, например.
+* http://www.reddit.com/r/learnpython/wiki/index - тут много полезных ссылок для знающих английский
+* https://www.reddit.com/r/learnpython - сам раздел
+* Плюс как альтернатива СПИЦИАЛИСТУ - http://nnm-club.me/forum/viewtopic.php?t=859590
+* http://rutracker.org/forum/viewtopic.php?t=4821521 - видео по алгоритмам от O'Reilly
 
 ### Классные библиотеки:
 * http://kivy.org - библиотека для разработки NUI под Android, Linux, Windows, MAC (и теоретически на IOS) на Python.
